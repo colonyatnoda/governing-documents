@@ -11,6 +11,10 @@ permalink: /
 
 Welcome to the repository for the governing documents of The Colony at NoDa Association. This repository contains transcriptions of the original documents, which were scanned and transcribed into Markdown format for better readability and ease of editing.
 
+## Property records
+
+Browse [plats and surveys](records/plats/), the [easement index](records/easements/), the [parking reservation](records/parking/) and [development history](records/history/). The [county lookup guide](records/#county-records) explains how to find the complete recorded documents.
+
 ## Purpose
 
 The purpose of this repository is to provide a clear and accessible version of the governing documents for The Colony at NoDa Association. These documents include the Declarations, Bylaws, and other important records that govern the operations and management of the association.

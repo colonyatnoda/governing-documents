@@ -8,6 +8,23 @@ layout: default
 
 Below is a list of all the documents available for download. The scanned documents are the original governing documents, while the generated documents are transcriptions of those scanned documents. Please note that the generated documents may contain errors or slight changes for readability.
 
+## Property records
+
+Browse [plats and surveys](records/plats/), the [easement index](records/easements/), the [parking reservation](records/parking/) and [development history](records/history/). The [county lookup guide](records/#county-records) explains how to find the complete recorded documents.
+
+## Mecklenburg County Register of Deeds
+
+These references apply to both the scanned and transcribed copies below. Exhibit references give the full declaration range.
+
+- **Master Declarations** — Book 14263, page 738 (start)
+- **Master Declarations Amendment** — Book 37107, pages 327–350
+- **Master Bylaws** — No separate recording reference verified. Related declaration starts at Book 14263, page 738.
+- **Rules and Regulations** — Effective August 7, 2024. No separate recording reference verified.
+- **Shops Declarations** — Book 14510, pages 542–599
+- **Shops Bylaws** — Exhibit B to the declaration, Book 14510, pages 542–599
+- **Lofts Declarations** — Book 14510, pages 770–828
+- **Lofts Bylaws** — Exhibit B to the declaration, Book 14510, pages 770–828
+
 ## Original Scanned Documents
 
 - [Master Declarations](docs/scanned-documents/master-declarations.pdf)
