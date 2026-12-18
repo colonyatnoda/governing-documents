@@ -1,0 +1,16 @@
+{
+  "name": "governing-documents",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/starlight": "^0.43.3",
+    "@fontsource/lobster": "^5.3.1",
+    "astro": "^7.5.2"
+  }
+}

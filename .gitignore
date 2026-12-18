@@ -1,9 +1,6 @@
-
-# Jekyll specific files
-_site/
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
+dist/
+.astro/
+public/docs/generated-documents/
 
 # Temporary files
 *.tmp

@@ -1,0 +1,90 @@
+:root {
+  --sl-color-accent-low: #482f20;
+  --sl-color-accent: #bd8354;
+  --sl-color-accent-high: #f3c299;
+  --sl-color-bg: #1c1b19;
+  --sl-color-bg-sidebar: #171614;
+  --sl-color-text: #e6e0d9;
+  --sl-color-hairline: #443e37;
+  --sl-color-hairline-light: #38332d;
+  --sl-nav-height: 4.5rem;
+}
+
+:root[data-theme='light'] {
+  --sl-color-bg: #fffcf7;
+  --sl-color-bg-sidebar: #f6f1e9;
+  --sl-color-text: #38332f;
+  --sl-color-white: #181714;
+  --sl-color-accent-low: #f2e0cf;
+  --sl-color-accent: #904b23;
+  --sl-color-accent-high: #723913;
+  --sl-color-hairline: #ded5cb;
+  --sl-color-hairline-light: #e9e0d7;
+}
+
+@media screen {
+  header.header {
+    background: #111110;
+    color: #fffdf7;
+    border-bottom: 4px solid #b48056;
+  }
+  header.header :is(.social-icons a, starlight-theme-select, select, .sl-menu-button) {
+    color: #fffdf7;
+  }
+  header.header option { color: #171614; background: #fffdf7; }
+  header.header button[data-open-modal] {
+    background: #292826;
+    color: #fffdf7;
+    border-color: #645d55;
+  }
+  header.header kbd { background: #403c37; color: #fffdf7; }
+  .sidebar-content a[aria-current='page'] {
+    color: #fffdf7;
+    background: #30251e;
+    box-shadow: inset 4px 0 #c58c5d;
+  }
+  .sl-markdown-content a { text-underline-offset: .17em; }
+}
+
+main h1, .sl-markdown-content h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  letter-spacing: -.025em;
+  line-height: 1.17;
+}
+
+.sl-markdown-content h1 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+  letter-spacing: .015em;
+}
+
+.sl-markdown-content h2 { font-size: 1.65rem; }
+.sl-markdown-content h3 { font-size: 1.16rem; }
+.sl-markdown-content p { line-height: 1.78; }
+
+.directory {
+  display: grid;
+  gap: 1px;
+  padding: 1px;
+  background: var(--sl-color-hairline);
+  border-radius: .55rem;
+  overflow: hidden;
+}
+.directory a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: .75rem 1.1rem;
+  background: var(--sl-color-black);
+  color: var(--sl-color-text);
+  font-weight: 500;
+  text-decoration: none;
+}
+.directory a:first-child { border-radius: .5rem .5rem 0 0; }
+.directory a:last-child { border-radius: 0 0 .5rem .5rem; }
+.directory a::after { content: '→'; font-size: 1.2rem; line-height: 1; }
+.directory a:is(:hover, :focus-visible) {
+  background: var(--sl-color-gray-6);
+  outline-offset: -3px;
+}

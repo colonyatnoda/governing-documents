@@ -1,23 +1,12 @@
----
-title: Home
-layout: home
-nav_order: 1
-description: >
-  This repository contains transcriptions of the original governing documents for The Colony at NoDa Association. These documents were scanned and transcribed into Markdown format for better readability and ease of editing.
-permalink: /
----
+# The Colony at NoDa governing documents
 
-# The Colony at NoDa Association Governing Documents
+[View the website](https://colonyatnoda.github.io/governing-documents/)
 
-Welcome to the repository for the governing documents of The Colony at NoDa Association. This repository contains transcriptions of the original documents, which were scanned and transcribed into Markdown format for better readability and ease of editing.
+## Local development
 
-## Property records
+Use Node.js 24 and run `npm ci`, then `npm run dev`. Open the printed URL under `/governing-documents/`. Run `npm run build` and `npm run preview` to check the static site and Pagefind search.
 
-Browse [plats and surveys](records/plats/), the [easement index](records/easements/), the [parking reservation](records/parking/) and [development history](records/history/). The [county lookup guide](records/#county-records) explains how to find the complete recorded documents.
-
-## Purpose
-
-The purpose of this repository is to provide a clear and accessible version of the governing documents for The Colony at NoDa Association. These documents include the Declarations, Bylaws, and other important records that govern the operations and management of the association.
+Edit the Markdown in `src/content/docs/`. Original scans live in `public/docs/scanned-documents/`. Only reviewed public extracts belong in `public/records/`. Run `bash scripts/pdfs.sh` with Pandoc and TeX Live before building to include generated PDFs. The manual Pages workflow runs that step and publishes `dist/`.
 
 ## Why GitHub?
 

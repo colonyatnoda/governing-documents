@@ -3,7 +3,7 @@
 {
 	"name": "Markdown Editing",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
-	"image": "mcr.microsoft.com/devcontainers/jekyll:bullseye",
+	"image": "mcr.microsoft.com/devcontainers/javascript-node:24-bookworm",
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},
@@ -23,5 +23,5 @@
 			]
 		}
 	},
-	"postCreateCommand": "sudo apt-get update && sudo apt-get install -y pandoc texlive-xetex"
+	"postCreateCommand": "sudo apt-get update && sudo apt-get install -y pandoc texlive-xetex texlive-latex-extra lmodern && npm ci"
 }

@@ -1,7 +1,9 @@
 function Pandoc(doc)
-    -- Ensure there is at least one block in the document
-    if #doc.blocks > 0 then
-        -- Remove the second block (which is the metadata section)
+    -- The transcription already contains the full legal title.
+    doc.meta.title = nil
+    -- The scan link is relative to the website and does not work in a PDF.
+    local link = doc.blocks[2]
+    if link and link.t == 'Para' and pandoc.utils.stringify(link) == 'Download the original scanned document (PDF)' then
         table.remove(doc.blocks, 2)
     end
 

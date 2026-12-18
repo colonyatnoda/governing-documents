@@ -1,20 +1,10 @@
 ---
 title: Rules & Regulations
-nav_order: 5.5
-layout: default
 ---
 
 # Rules and Regulations of THE COLONY AT NODA ASSOCIATION, INC
 
-- [Rules and Regulations of THE COLONY AT NODA ASSOCIATION, INC](#rules-and-regulations-of-the-colony-at-noda-association-inc)
-  - [Quick List of Do’s and Don’ts](#quick-list-of-dos-and-donts)
-    - [Do](#do)
-    - [Don’t](#dont)
-  - [Article 1 - Vehicles and Parking](#article-1---vehicles-and-parking)
-  - [Article 2 – Noise, Nuisances, and Violations](#article-2--noise-nuisances-and-violations)
-  - [Article 3 – Pets](#article-3--pets)
-  - [Article 4 – Trash and Recycling](#article-4--trash-and-recycling)
-  - [Article 5 – Rentals](#article-5--rentals)
+[Download the original scanned document (PDF)](/governing-documents/docs/scanned-documents/rules-and-regulations.pdf)
 
 **THE COLONY AT NODA ASSOCIATION, INC., and SHOPS AT THE COLONY OWNERS ASSOCIATION, INC., and THE COLONY LOFTS CONDOMINIUM HOMEOWNERS ASSOCIATION, INC.**
 

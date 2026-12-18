@@ -1,12 +1,6 @@
 ---
-layout: default
 title: Parking easement
-nav_order: 3
-parent: Property records
-permalink: /records/parking/
 ---
-
-# Parking easement
 
 **Mecklenburg County Register of Deeds · Book 13739, pages 134–138 · 2002122998**
 
@@ -32,12 +26,12 @@ Gateway Homes IV, LLC executed the reservation on April 26, 2002. It was recorde
 
 **Book 13739, page 137.** The hatched wedge sits along the rear of Lot 33. The drawing labels the parking easement area and paved parking separately. The title block dates the survey February 14, 2002 and marks it updated April 25, 2002. The written instrument and Exhibit A instead cite April 10, 2002.
 
-[![Book 13739, page 137, Flowe survey showing the hatched parking area and Lots 32–34]({{ '/records/flowe.png' | relative_url }})]({{ '/records/flowe.pdf' | relative_url }})
+[![Book 13739, page 137, Flowe survey showing the hatched parking area and Lots 32–34](/governing-documents/records/flowe.png)](/governing-documents/records/flowe.pdf)
 
-[Download drawing extract (PDF) — Book 13739, page 137, Flowe survey showing the hatched parking area and Lots 32–34]({{ '/records/flowe.pdf' | relative_url }})
+[Download drawing extract (PDF) — Book 13739, page 137, Flowe survey showing the hatched parking area and Lots 32–34](/governing-documents/records/flowe.pdf)
 
-See [Map Book 6, page 903]({{ '/records/plats/' | relative_url }}#johnston-manufacturing-company) for the earlier lots and the [easement index]({{ '/records/easements/' | relative_url }}) for the separate Shops parking provision in Book 14263, page 738, §4.4.
+See [Map Book 6, page 903](/governing-documents/records/plats/#johnston-manufacturing-company) for the earlier lots and the [easement index](/governing-documents/records/easements/) for the separate Shops parking provision in Book 14263, page 738, §4.4.
 
 ---
 
-These summaries and excerpts are for reference. The recorded documents control. [County lookup and source notes]({{ '/records/' | relative_url }}#county-records)
+These summaries and excerpts are for reference. The recorded documents control. [County lookup and source notes](/governing-documents/records/#county-records)
